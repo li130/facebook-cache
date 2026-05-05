@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: facebook-cache
+
+  data:
+    redis:
+      url: redis://127.0.0.1:6379
+      database: 0
